@@ -1,9 +1,0 @@
-ΣΤΟ ΠΑΚΕΤΟ CONTROLLER ΒΡΙΣΚΕΤΑΙ Η MAIN ΠΟΥ ΤΡΕΧΕΙ ΤΟ ΠΑΧΝΙΔΙ
-
-ΔΕΝ ΕΧΩ ΦΤΑΞΕΙ :
-ΤΗΝ ΚΙΝΗΣΗ ΤΟΥ SCOUT
-ΤΑ GAMEMODES ΓΙΑ ΤΟ GAME
-ΔΙΑΣΩΣΗ ΠΙΟΝΙΟΥ
-JUNIT TESTS
-
-TO GAME ΓΡΑΦΤΗΚΕ ΣΕ INTELIJ ΜΕ ΤΟ PHASE2 ΩΣ ΤΟ PROJECT
